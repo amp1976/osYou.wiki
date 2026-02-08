@@ -1,6 +1,9 @@
 ## Shortcuts
 
 ### Task  List
-Adding new tasks
-<br><br>
-Seeing tasks you added
+Add a task // Edit it // Delete it <br>
+Check off a task<br>
+See tasks you added<br><br><br>
+
+
+
